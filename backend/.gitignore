@@ -28,6 +28,11 @@ vendor/
 # 配置文件（含敏感信息）
 config/config.yaml
 
+# ========== 文档 ==========
+# 只保留 README.md，其余设计文档不提交
+*.md
+!README.md
+
 # ========== 临时文件 ==========
 *.log
 *.tmp
