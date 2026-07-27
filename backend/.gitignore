@@ -1,0 +1,42 @@
+# ========== Go ==========
+# 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+tmp/
+
+# 依赖
+vendor/
+
+# ========== IDE ==========
+# JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+# ========== 环境 ==========
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 配置文件（含敏感信息）
+config/config.yaml
+
+# ========== 临时文件 ==========
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# ========== Swagger ==========
+# docs.go / swagger.json / swagger.yaml 由 swag init 生成，建议提交
+# 如果想忽略，取消下面注释：
+# docs/docs.go
+# docs/swagger.json
+# docs/swagger.yaml

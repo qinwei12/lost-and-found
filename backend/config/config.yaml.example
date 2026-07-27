@@ -1,0 +1,11 @@
+app:
+  name: LostAndFound
+  port: :9001
+
+database:
+  host: postgresql://<user>:<password>@<host>/<dbname>?sslmode=require
+  MaxIdle: 10
+  MaxActive: 100
+
+auth:
+  JWT_SECRET: <your-jwt-secret>
